@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS recordings (
+ reader_hash TEXT NOT NULL, id TEXT NOT NULL, object_key TEXT NOT NULL,
+ duration_ms INTEGER NOT NULL, created_at INTEGER NOT NULL, bytes INTEGER NOT NULL,
+ deleted INTEGER NOT NULL DEFAULT 0, ready INTEGER NOT NULL DEFAULT 0,
+ PRIMARY KEY (reader_hash, id)
+);

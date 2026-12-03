@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeShake</string>
+    <string name="safety_mode_channel_name">Safety Mode</string>
+    <string name="safety_mode_channel_description">Shows when shake monitoring is armed.</string>
+    <string name="emergency_channel_name">Emergency alerts</string>
+    <string name="emergency_channel_description">Urgent SOS countdown and active emergency status.</string>
+</resources>

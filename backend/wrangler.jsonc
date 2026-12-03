@@ -1,0 +1,13 @@
+{
+  "name": "safeshake-tracking",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-10-07",
+  "d1_databases": [{"binding":"DB","database_name":"safeshake-sessions","database_id":"REPLACE_WITH_YOUR_D1_DATABASE_ID","migrations_dir":"migrations"}],
+  "ratelimits": [
+    {"name":"CREATE_LIMIT","namespace_id":"1001","simple":{"limit":10,"period":60}},
+    {"name":"READ_LIMIT","namespace_id":"1002","simple":{"limit":120,"period":60}}
+  ],
+  "triggers": {"crons":["*/15 * * * *"]},
+  "observability": {"enabled":false},
+  "r2_buckets": [{"binding":"AUDIO","bucket_name":"safeshake-emergency-audio"}]
+}
